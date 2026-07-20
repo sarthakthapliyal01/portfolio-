@@ -426,7 +426,7 @@ function IntroPage({ onBack }) {
 
         <div className="intro-video-wrap">
           <video className="intro-video" controls>
-            <source src="/intro.mp4" type="video/mp4" />
+            <source src={process.env.PUBLIC_URL + "/intro.mp4"} type="video/mp4" />
           </video>
         </div>
       </section>
