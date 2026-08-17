@@ -68,22 +68,22 @@ const SKILLS = [
 
 const MailIcon = () => (
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" /><polyline points="22,6 12,13 2,6" />
   </svg>
 );
 const GithubIcon = () => (
   <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
   </svg>
 );
 const LinkedinIcon = () => (
   <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
   </svg>
 );
 
 // ─── Navbar ───────────────────────────────────────────────────────────────────
-function Navbar({ setSidebarOpen, onNavigate, currentPage }) {
+function Navbar({ setSidebarOpen }) {
   const [scrolled, setScrolled] = useState(false);
   useEffect(() => {
     const h = () => setScrolled(window.scrollY > 40);
@@ -93,27 +93,15 @@ function Navbar({ setSidebarOpen, onNavigate, currentPage }) {
   return (
     <header className={`navbar ${scrolled ? 'scrolled' : ''}`}>
       <div className="nav-left">
-        <div className="nav-logo" onClick={() => onNavigate('home')} style={{ cursor: 'pointer' }}>ST</div>
-        <h2 className="nav-name" onClick={() => onNavigate('home')} style={{ cursor: 'pointer' }}>
+        <div className="nav-logo" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} style={{ cursor: 'pointer' }}>ST</div>
+        <h2 className="nav-name" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} style={{ cursor: 'pointer' }}>
           <span className="blue">Sarthak</span>Thapliyal
         </h2>
       </div>
       <ul className="nav-links">
-        {currentPage === 'home'
-          ? ['about','skills','projects','contact'].map(s => (
-              <li key={s}><a href={`#${s}`}>{s[0].toUpperCase()+s.slice(1)}</a></li>
-            ))
-          : <li><a href="#" onClick={e => { e.preventDefault(); onNavigate('home'); }}>← Back Home</a></li>
-        }
-        <li>
-          <a
-            href="#"
-            onClick={e => { e.preventDefault(); onNavigate(currentPage === 'intro' ? 'home' : 'intro'); }}
-            className={currentPage === 'intro' ? 'nav-active' : ''}
-          >
-            {currentPage === 'intro' ? '🏠 Home' : '🎬 Intro'}
-          </a>
-        </li>
+        {['about', 'skills', 'projects', 'contact'].map(s => (
+          <li key={s}><a href={`#${s}`}>{s[0].toUpperCase() + s.slice(1)}</a></li>
+        ))}
       </ul>
       <div className="nav-icons">
         <a href="mailto:sarthakthapliyal007@gmail.com" aria-label="Email" className="icon-btn"><MailIcon /></a>
@@ -121,28 +109,23 @@ function Navbar({ setSidebarOpen, onNavigate, currentPage }) {
         <a href="https://www.linkedin.com/in/sarthak-thapliyal-2382b9344/" target="_blank" rel="noreferrer" aria-label="LinkedIn" className="icon-btn"><LinkedinIcon /></a>
       </div>
       <button className="menu-btn" onClick={() => setSidebarOpen(true)}>
-        <span/><span/><span/>
+        <span /><span /><span />
       </button>
     </header>
   );
 }
 
 // ─── Sidebar ──────────────────────────────────────────────────────────────────
-function Sidebar({ open, onClose, onNavigate }) {
+function Sidebar({ open, onClose }) {
   return (
     <>
       <div className={`overlay ${open ? 'visible' : ''}`} onClick={onClose} />
       <aside className={`sidebar ${open ? 'open' : ''}`}>
         <button className="close-btn" onClick={onClose}>✕</button>
         <ul>
-          {['Home','About','Skills','Projects','Contact'].map(s => (
-            <li key={s}><a href={s==='Home'?'#':`#${s.toLowerCase()}`} onClick={() => { onNavigate('home'); onClose(); }}>{s}</a></li>
+          {['Home', 'About', 'Skills', 'Projects', 'Contact'].map(s => (
+            <li key={s}><a href={s === 'Home' ? '#' : `#${s.toLowerCase()}`} onClick={onClose}>{s}</a></li>
           ))}
-          <li>
-            <a href="#" onClick={e => { e.preventDefault(); onNavigate('intro'); onClose(); }}>
-              🎬 Intro
-            </a>
-          </li>
         </ul>
         <div className="sb-icons">
           <a href="mailto:sarthakthapliyal007@gmail.com" className="icon-btn"><MailIcon /></a>
@@ -155,7 +138,7 @@ function Sidebar({ open, onClose, onNavigate }) {
 }
 
 // ─── Hero ─────────────────────────────────────────────────────────────────────
-function Hero({ onNavigate }) {
+function Hero() {
   const [show, setShow] = useState(false);
   useEffect(() => { setTimeout(() => setShow(true), 80); }, []);
   return (
@@ -163,7 +146,7 @@ function Hero({ onNavigate }) {
       <div className="orb orb1" /><div className="orb orb2" /><div className="orb orb3" />
       <div className={`hero-text ${show ? 'hero-in' : ''}`}>
         <div className="badge"><span className="badge-dot" />Software Developer · AI/ML Specialist</div>
-        <h1>Providing <span className="gradient">the best</span><br/>Project <span className="gradient">Experience</span></h1>
+        <h1>Providing <span className="gradient">the best</span><br />Project <span className="gradient">Experience</span></h1>
         <p>I'm a Software Developer specialized in AI/ML, with hands-on experience building intelligent systems and tools. I also craft web applications to bring ideas to life.</p>
         <div className="hero-btns">
           <a href="/Sarthak's Resume.pdf" target="_blank" rel="noreferrer" className="btn-primary">📄 My Resume</a>
@@ -193,14 +176,6 @@ function Hero({ onNavigate }) {
         >
           <source src="/videos/hero-video.mp4" type="video/mp4" />
         </video>
-        {/* Intro page CTA badge on the hero visual */}
-        <button
-          className="intro-badge-btn"
-          onClick={() => onNavigate('intro')}
-          title="See my intro"
-        >
-          🎬 Watch My Intro
-        </button>
       </div>
       <div className="scroll-hint">
         <div className="scroll-mouse"><div className="scroll-wheel" /></div>
@@ -325,9 +300,9 @@ function Contact() {
           </div>
         </div>
         <form className={`cform ${inView ? 'fade-up' : ''}`} onSubmit={handle} style={{ animationDelay: '0.15s' }}>
-          <div className="fg"><label>Full Name</label><input placeholder="Your full name" value={form.name} onChange={e => setForm({...form,name:e.target.value})} required /></div>
-          <div className="fg"><label>Email Address</label><input type="email" placeholder="your@email.com" value={form.email} onChange={e => setForm({...form,email:e.target.value})} required /></div>
-          <div className="fg"><label>Message</label><textarea placeholder="Share your thoughts..." rows={5} value={form.message} onChange={e => setForm({...form,message:e.target.value})} required /></div>
+          <div className="fg"><label>Full Name</label><input placeholder="Your full name" value={form.name} onChange={e => setForm({ ...form, name: e.target.value })} required /></div>
+          <div className="fg"><label>Email Address</label><input type="email" placeholder="your@email.com" value={form.email} onChange={e => setForm({ ...form, email: e.target.value })} required /></div>
+          <div className="fg"><label>Message</label><textarea placeholder="Share your thoughts..." rows={5} value={form.message} onChange={e => setForm({ ...form, message: e.target.value })} required /></div>
           <button type="submit" className={`btn-primary ${sent ? 'sent' : ''}`}>{sent ? '✅ Sent!' : '📨 Send Message'}</button>
         </form>
       </div>
@@ -349,167 +324,22 @@ function Footer() {
   );
 }
 
-// ─── IntroPage ────────────────────────────────────────────────────────────────
-// Helper: convert a YouTube / Vimeo / Google Drive share URL to an embeddable URL
-function toEmbedUrl(url) {
-  if (!url) return '';
-  // YouTube: youtu.be/ID  or  youtube.com/watch?v=ID
-  const ytShort = url.match(/youtu\.be\/([^?&]+)/);
-  if (ytShort) return `https://www.youtube.com/embed/${ytShort[1]}`;
-  const ytWatch = url.match(/youtube\.com\/watch\?(?:.*&)?v=([^&]+)/);
-  if (ytWatch) return `https://www.youtube.com/embed/${ytWatch[1]}`;
-  const ytEmbed = url.match(/youtube\.com\/embed\//);
-  if (ytEmbed) return url;
-  // Vimeo
-  const vimeo = url.match(/vimeo\.com\/(\d+)/);
-  if (vimeo) return `https://player.vimeo.com/video/${vimeo[1]}`;
-  // Google Drive: /file/d/ID/view
-  const gdrive = url.match(/\/file\/d\/([^/]+)/);
-  if (gdrive) return `https://drive.google.com/file/d/${gdrive[1]}/preview`;
-  // Already a direct mp4 / embed URL – return as-is
-  return url;
-}
-
-function IntroPage({ onBack }) {
-  const [videoUrl, setVideoUrl] = useState('');
-  const [videoInput, setVideoInput] = useState('');
-  const [essay, setEssay] = useState('');
-  const [essayDraft, setEssayDraft] = useState('');
-  const [editingVideo, setEditingVideo] = useState(true);
-  const [editingEssay, setEditingEssay] = useState(true);
-  const [show, setShow] = useState(false);
-
-  useEffect(() => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-    setTimeout(() => setShow(true), 60);
-  }, []);
-
-  const embedUrl = toEmbedUrl(videoUrl);
-
-  const handleVideoSave = () => {
-    setVideoUrl(videoInput.trim());
-    setEditingVideo(false);
-  };
-
-  const handleEssaySave = () => {
-    setEssay(essayDraft);
-    setEditingEssay(false);
-  };
-
-  return (
-    <div className={`intro-page ${show ? 'intro-page-in' : ''}`}>
-      {/* background orbs reused from main theme */}
-      <div className="orb orb1" /><div className="orb orb2" /><div className="orb orb3" />
-
-      {/* ── Page header ── */}
-      <div className="intro-header">
-        <button className="intro-back-btn" onClick={onBack}>← Back</button>
-        <div className="intro-title-wrap">
-          <span className="intro-eyebrow">Personal Introduction</span>
-          <h1 className="intro-page-title">Meet <span className="gradient">Sarthak</span> 👋</h1>
-          <p className="intro-page-sub">A quick video hello and a few words about who I am beyond the code.</p>
-        </div>
-      </div>
-
-      {/* ── Video Section ── */}
-      <section className="intro-section">
-        <div className="intro-section-label">
-          <span className="intro-section-icon">🎬</span>
-          <div>
-            <h2>Self Introduction Video</h2>
-            <p>Paste a YouTube, Vimeo, Google Drive, or direct video link below.</p>
-          </div>
-          {!editingVideo && (
-            <button className="intro-edit-btn" onClick={() => setEditingVideo(true)}>✏️ Edit</button>
-          )}
-        </div>
-
-        <div className="intro-video-wrap">
-          <video className="intro-video" controls>
-            <source src={process.env.PUBLIC_URL + "/intro.mp4"} type="video/mp4" />
-          </video>
-        </div>
-      </section>
-
-      {/* ── Essay Section ── */}
-<section className="intro-section">
-  <div className="intro-section-label">
-    <span className="intro-section-icon">📝</span>
-    <div>
-      <h2>My Essay</h2>
-      <p>Write anything — a personal statement, cover letter, or a short story about yourself.</p>
-    </div>
-  </div>
-
-  <div className="intro-essay-display">
-    <h3>Future of Higher Education in India</h3>
-
-    <p>
-      Higher education in India is changing very fast. Earlier, most colleges focused only on theoretical knowledge, but now the focus is slowly shifting towards practical skills and real-world learning. In the future, higher education in India will become more flexible, skill-based, and technology-driven.
-    </p>
-
-    <p>
-      One of the biggest changes will be the use of technology. Online learning platforms, virtual classrooms, and digital resources are already becoming common. In the coming years, students will be able to learn from anywhere, not just from physical classrooms. This will make education more accessible, especially for students living in remote areas.
-    </p>
-
-    <p>
-      Another important change is the focus on skills instead of just degrees. Companies today want people who can solve problems, think creatively, and work in teams. So, colleges will start offering more practical training, internships, and project-based learning. Courses will be designed in a way that students become job-ready.
-    </p>
-
-    <p>
-      The New Education Policy (NEP) is also playing a big role in shaping the future. It allows students to choose subjects from different fields, which means a student can study both science and arts together. This flexibility will help students follow their interests and build diverse careers.
-    </p>
-
-    <p>
-      In the future, collaboration with international universities will also increase. Indian students may get more opportunities to study abroad or attend foreign courses from India itself. This will improve the quality of education and give global exposure.
-    </p>
-
-    <p>
-      However, there are still some challenges. Not all students have access to good internet or digital devices. Also, the quality of education is not the same in every college. These issues need to be solved for a better future.
-    </p>
-
-    <p>
-      In conclusion, the future of higher education in India looks promising. With the help of technology, better policies, and focus on skills, education will become more useful and accessible. If the challenges are handled properly, India can become a global leader in education.
-    </p>
-  </div>
-</section>
-
-      <div className="intro-bottom-cta">
-        <p>Want to get in touch?</p>
-        <a href="mailto:sarthakthapliyal007@gmail.com" className="btn-primary">📨 Email Me</a>
-      </div>
-    </div>
-  );
-}
-
 // ─── App ──────────────────────────────────────────────────────────────────────
 export default function App() {
   const [sidebarOpen, setSidebarOpen] = useState(false);
-  const [currentPage, setCurrentPage] = useState('home');
-
-  const navigate = (page) => {
-    setCurrentPage(page);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
 
   return (
     <div className="app">
       <div className="bg-stars" />
       <div className="bg-nebula" />
-      <Navbar setSidebarOpen={setSidebarOpen} onNavigate={navigate} currentPage={currentPage} />
-      <Sidebar open={sidebarOpen} onClose={() => setSidebarOpen(false)} onNavigate={navigate} />
+      <Navbar setSidebarOpen={setSidebarOpen} />
+      <Sidebar open={sidebarOpen} onClose={() => setSidebarOpen(false)} />
       <main>
-        {currentPage === 'home' ? (
-          <>
-            <Hero onNavigate={navigate} />
-            <About />
-            <Skills />
-            <Projects />
-            <Contact />
-          </>
-        ) : (
-          <IntroPage onBack={() => navigate('home')} />
-        )}
+        <Hero />
+        <About />
+        <Skills />
+        <Projects />
+        <Contact />
       </main>
       <Footer />
     </div>
